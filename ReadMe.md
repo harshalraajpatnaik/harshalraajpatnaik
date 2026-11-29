@@ -22,12 +22,11 @@ Senior Lead Software Engineer & Cloud Architect | Technical Product Strategy & E
 
 # Top Repositories:
 
-<div width="100%" align="center"><a href="https://github.com/harshalraajpatnaik/portfolio" align="left"><img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=harshalraajpatnaik&repo=portfolio&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a><a href="https://github.com/harshalraajpatnaik/CloudScale" align="right"><img align="right" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=harshalraajpatnaik&repo=CloudScale&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a></div><br /><br /><br /><br /><br />
-
+<div width="100%" align="center"><a href="https://github.com/harshalraajpatnaik/portfolio" align="left"><img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=harshalraajpatnaik&repo=portfolio&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a><a href="https://github.com/harshalraajpatnaik/CloudScale" align="right"><img align="right" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=harshalraajpatnaik&repo=CloudScale&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a></div><br /><br /><br /><br /><br /><br /><br /><br />
 <div width="100%" align="center"><a href="https://github.com/harshalraajpatnaik/Workflow-Reliability-Lab" align="left"><img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=harshalraajpatnaik&repo=Workflow-Reliability-Lab&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a><a href="https://github.com/harshalraajpatnaik/SthiraX" align="right"><img align="right" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=harshalraajpatnaik&repo=SthiraX&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a></div>
 
 
-<br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br />
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
